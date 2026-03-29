@@ -128,7 +128,7 @@ mysql --version
 
 ```bash
 # If using git
-git clone <repository-url>
+git clone https://github.com/r-kjha/Buyer_Portal-TechKraft.git
 cd buyer-portal
 
 # Or manually download and extract the zip file
